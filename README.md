@@ -29,10 +29,11 @@ Then open http://localhost:8000.
 | `data/choices.json` | The decisions and What Ifs |
 | `data/lines.json` | What the characters say |
 | `data/heroes.json`, `data/world.json` | Characters, places, factions and eras |
+| `logos/`, `data/logos.json` | Real film and show logos and team marks. Options > Official logos switches back to the drawn ones. |
 | `audio/` | Voices (one file per era), music and effects. `data/clips.json` holds the position of each voice clip. |
 
 ## Credits
 
 Inspired by [usaciv](https://karpathy.ai/usaciv/) by Andrej Karpathy. Voices made with [Kokoro](https://github.com/hexgrad/kokoro) and [Chatterbox](https://github.com/resemble-ai/chatterbox); they do not copy the film actors. Music played with the FluidR3 GM soundfont. Coastlines from Natural Earth. Facts from the MCU Wiki, Wikipedia and timeline videos.
 
-This is an unofficial, non-commercial fan project. It is not connected with, or approved by, Marvel or Disney, who own the characters and names.
+This is an unofficial, non-commercial fan project. It is not connected with, or approved by, Marvel or Disney, who own the characters, names and logos. The logo files come from Wikimedia Commons. Keep this repository private while they are in it.
